@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480">
+<defs>
+<filter id="grain"><feTurbulence baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="face" x2=".7" y2="1"><stop stop-color="#fffef3"/><stop offset="1" stop-color="#c6cabe"/></linearGradient>
+<linearGradient id="side" x2="1" y2=".3"><stop stop-color="#687267"/><stop offset="1" stop-color="#b8bdae"/></linearGradient>
+<radialGradient id="crt"><stop stop-color="#36443e"/><stop offset="1" stop-color="#111815"/></radialGradient>
+<pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#111" opacity=".32" d="M0 0H4"/></pattern>
+<pattern id="vents" width="7" height="50" patternUnits="userSpaceOnUse"><rect width="4" height="49" rx="2" fill="#263029"/></pattern>
+<pattern id="keys" width="20" height="16" patternUnits="userSpaceOnUse"><rect width="19" height="16" rx="3" fill="#6d756d"/><rect width="17" height="12" rx="2" fill="#f7f5ef" stroke="#222" stroke-width=".6"/><path d="M4 4h3" stroke="#606962"/></pattern>
+<path id="star" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15" fill="#f7f5ef" stroke="none"/>
+</defs>
+<ellipse cx="304" cy="410" rx="196" ry="19" fill="#606962" opacity=".25" filter="url(#soft)"/>
+<g filter="url(#grain)" stroke="#1c2422" fill="url(#face)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+
+<g transform="rotate(-10 280 245)">
+<rect x="135" y="66" width="285" height="353" rx="14" fill="url(#side)"/>
+<rect x="135" y="59" width="285" height="351" rx="14" fill="#b2bba9"/>
+<path d="M151 86h252v305H151Z" fill="#fffdf6"/>
+<path d="M215 99V73q0-10 10-10h29a23 23 0 0 1 46 0h28q10 0 10 10v26Z"/>
+<circle cx="277" cy="63" r="7" fill="#687267"/>
+<path d="M177 134h112" stroke-width="12"/><path d="M177 157h188M177 169h103" stroke="#606962" stroke-width="4"/>
+<g fill="#dde7d8" stroke-width="2"><path d="M177 195h75v23h-75zm0 39h140v23H177zm0 39h102v23H177z"/></g>
+<path d="M177 319h192m-192 16h126m-126 16h155" stroke="#606962" stroke-width="4"/>
+<path d="M346 349l10 10 23-27" fill="none" stroke="#c64a28" stroke-width="6"/>
+</g>
+<g transform="rotate(-33 380 222)">
+<rect x="368" y="294" width="24" height="69" fill="url(#side)"/>
+<rect x="359" y="333" width="42" height="125" rx="14" fill="url(#crt)"/>
+<path d="M360 355h40" stroke="#eb632f" stroke-width="8"/>
+<circle cx="380" cy="222" r="99" fill="url(#side)"/>
+<circle cx="383" cy="217" r="97"/>
+<circle cx="383" cy="217" r="84" fill="#f7f5ef"/>
+<g transform="rotate(23 383 217)">
+<path d="M315 177h62v21h-62zm0 67h61v21h-61z" fill="#dde7d8"/>
+<rect x="315" y="209" width="135" height="23" fill="#db6037"/>
+</g>
+<path d="M325 180q24-37 67-31" stroke="white" stroke-width="10" fill="none"/>
+</g>
+</g></svg>
