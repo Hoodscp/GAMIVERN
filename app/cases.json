@@ -1,0 +1,807 @@
+{
+  "ko": {
+    "tabs": [
+      "AI 앱",
+      "게임",
+      "소프트웨어",
+      "하드웨어"
+    ],
+    "base": "전체 참여자 기준",
+    "reasonBase": "미완료자 1인당 주된 이유 1개",
+    "reasons": "완료하지 못한 이유",
+    "cases": [
+      {
+        "title": "한국 플레이어는 스토어에서 게임의 매력을 파악할 수 있을까?",
+        "headline": "16명 중 7명이 데모 설치를 마치지 않았습니다.",
+        "brief": "해외 인디 스튜디오는 한국어 스토어 페이지에서 협동 플레이의 특징이 잘 전달되는지 알고 싶었습니다.",
+        "method": "협동 게임을 즐기는 국내 PC 사용자에게 소개 페이지를 보여주고 데모 설치 여부를 스스로 결정하게 했습니다.",
+        "observation": "영상은 세계관 소개로 시작했습니다. 참여자는 친구와 어떤 역할을 나눠 맡는지 확인하려고 후반부로 건너뛰었습니다.",
+        "advice": "첫 영상에서 두 플레이어가 역할을 나눠 문제를 푸는 장면을 보여주세요. 한국어 지원 범위와 필요한 인원도 설치 버튼 옆에 표시합니다.",
+        "next": "기존 영상과 협동 장면으로 시작하는 영상을 비교해 규칙 이해도와 설치율을 확인합니다.",
+        "steps": [
+          "스토어 방문",
+          "영상 재생",
+          "데모 선택",
+          "설치 완료"
+        ],
+        "before": "모험을 시작하세요",
+        "after": "친구와 둘이 퍼즐을 풀어보세요",
+        "actions": [
+          [
+            "협동 방식이 모호함",
+            "첫 10초에 실제 플레이 삽입",
+            "협동 방식 설명 성공률"
+          ],
+          [
+            "한국어 지원 여부 불명",
+            "지원 언어 표기",
+            "언어 정보 확인 시간"
+          ],
+          [
+            "필요 인원 불명",
+            "2인 필수 표시",
+            "인원 조건 정답률"
+          ]
+        ]
+      },
+      {
+        "title": "팀 관리 툴에서 첫 동료 초대는 왜 멈출까?",
+        "headline": "15명 중 9명만 동료에게 초대를 보냈습니다.",
+        "brief": "해외 SaaS 팀은 한국 기업의 시험 도입 단계에서 팀 구성이 늦어지는 이유를 찾고자 했습니다.",
+        "method": "국내 소규모 팀 관리자에게 가상 프로젝트를 만들고 편집 권한으로 동료 한 명을 초대하도록 요청했습니다.",
+        "observation": "관리자는 ‘멤버’가 문서를 수정할 수 있는지 알아보려고 초대 창을 닫고 설정으로 이동했습니다.",
+        "advice": "권한 이름 옆에 가능한 작업을 적고, 발송 전 초대 대상과 권한을 확인할 수 있게 합니다.",
+        "next": "새 관리자가 첫 시도에 올바른 권한으로 초대하는지 확인하고 소요 시간을 비교합니다.",
+        "steps": [
+          "가입 완료",
+          "프로젝트 생성",
+          "초대 창 열기",
+          "초대 발송"
+        ],
+        "before": "멤버",
+        "after": "편집자 · 문서 수정 가능",
+        "actions": [
+          [
+            "권한 차이 불명확",
+            "역할별 작업 예시 제공",
+            "권한 선택 정확도"
+          ],
+          [
+            "초대 메뉴 찾기 어려움",
+            "프로젝트 상단에 초대 배치",
+            "메뉴 발견 시간"
+          ],
+          [
+            "발송 범위가 불안함",
+            "수신자 미리보기",
+            "발송 전 이탈률"
+          ]
+        ]
+      },
+      {
+        "title": "스마트 센서를 혼자 설치할 수 있을까?",
+        "headline": "12명 중 7명이 도움 없이 첫 측정값을 확인했습니다.",
+        "brief": "스마트 센서 제조사는 한국 출시 전 설명서와 앱만으로 초기 설치가 가능한지 확인하려 했습니다.",
+        "method": "스마트홈 기기를 처음 쓰는 참가자에게 센서와 한국어 설명서를 주고 스마트폰 연결부터 첫 측정까지 관찰했습니다.",
+        "observation": "참여자는 천천히 깜박이는 표시등을 연결 준비 신호로 오해해 기기 검색을 반복했습니다.",
+        "advice": "설명서와 앱에 같은 표시등 그림을 쓰고 점멸 속도별 상태를 나란히 보여주세요.",
+        "next": "수정한 설명서로 도움 없이 설치한 비율과 첫 측정까지 걸린 시간을 다시 측정합니다.",
+        "steps": [
+          "제품 개봉",
+          "앱 실행",
+          "센서 연결",
+          "측정값 확인"
+        ],
+        "before": "표시등 확인",
+        "after": "빠르게 깜박이면 연결하세요",
+        "actions": [
+          [
+            "표시등 해석 오류",
+            "점멸 예시 추가",
+            "첫 연결 성공률"
+          ],
+          [
+            "권한 요청 목적 불명",
+            "기기 검색 목적 설명",
+            "권한 화면 이탈률"
+          ],
+          [
+            "첫 측정 대기시간 불명",
+            "측정 진행 상태 표시",
+            "불필요한 재시도 횟수"
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "tabs": [
+      "AI app",
+      "Game",
+      "Software",
+      "Hardware"
+    ],
+    "base": "All participants",
+    "reasonBase": "One main reason per non-completer",
+    "reasons": "Why people stopped",
+    "cases": [
+      {
+        "title": "Does the store page explain how co-op works?",
+        "headline": "7 of 16 players did not finish installing the demo.",
+        "brief": "An indie studio wanted to know whether its Korean store page conveyed the appeal of playing together.",
+        "method": "Korean PC players who enjoy co-op games explored the listing and decided whether to install the demo.",
+        "observation": "The trailer opened with lore. A player skipped ahead to see what each friend would actually do.",
+        "advice": "Open with two players solving a puzzle together. Put language support and player count beside the install button.",
+        "next": "Compare the two trailers on understanding of the rules and installation rate.",
+        "steps": [
+          "Store visit",
+          "Trailer played",
+          "Demo selected",
+          "Installed"
+        ],
+        "before": "Start your adventure",
+        "after": "Solve puzzles with a friend",
+        "actions": [
+          [
+            "Unclear co-op roles",
+            "Show gameplay in the first 10 seconds",
+            "Correctly explained roles"
+          ],
+          [
+            "Language support unclear",
+            "List supported languages",
+            "Time to find language details"
+          ],
+          [
+            "Player count unclear",
+            "State that two players are required",
+            "Correct player count"
+          ]
+        ]
+      },
+      {
+        "title": "What holds up the first teammate invitation?",
+        "headline": "Only 9 of 15 admins sent an invitation.",
+        "brief": "A SaaS team wanted to understand why Korean customers were slow to set up teams during a trial.",
+        "method": "Small-team admins in Korea created a test project and tried to invite one colleague with editing rights.",
+        "observation": "An admin closed the invite window to check whether a member could edit documents.",
+        "advice": "Describe what each role allows. Show the recipient and permissions before sending.",
+        "next": "Measure time and correct permissions on the first attempt with new admins.",
+        "steps": [
+          "Signed up",
+          "Created project",
+          "Opened invite",
+          "Sent invite"
+        ],
+        "before": "Member",
+        "after": "Editor · Can edit documents",
+        "actions": [
+          [
+            "Roles hard to distinguish",
+            "Give examples of allowed tasks",
+            "Correct role selected"
+          ],
+          [
+            "Invite hard to find",
+            "Place invite in project header",
+            "Time to find invite"
+          ],
+          [
+            "Unsure who gets access",
+            "Preview recipients",
+            "Abandonment before sending"
+          ]
+        ]
+      },
+      {
+        "title": "Can a first-time owner set up a smart sensor alone?",
+        "headline": "7 of 12 people saw their first reading without help.",
+        "brief": "A device maker wanted to check if its Korean guide and app were enough for setup.",
+        "method": "First-time smart home users unboxed a sensor, paired it with a phone and looked for a reading.",
+        "observation": "A participant mistook a slow blink for pairing mode and repeatedly searched for the sensor.",
+        "advice": "Use matching illustrations in the guide and app to distinguish slow and fast blinking.",
+        "next": "Retest unaided completion and time to first reading with the revised guide.",
+        "steps": [
+          "Unboxed",
+          "Opened app",
+          "Paired sensor",
+          "Viewed reading"
+        ],
+        "before": "Check the light",
+        "after": "Connect when the light flashes quickly",
+        "actions": [
+          [
+            "Misread indicator",
+            "Illustrate blink speeds",
+            "First pairing success"
+          ],
+          [
+            "Permission unclear",
+            "Explain device discovery",
+            "Exits at permission prompt"
+          ],
+          [
+            "Wait time unknown",
+            "Show measurement progress",
+            "Unnecessary retries"
+          ]
+        ]
+      }
+    ]
+  },
+  "ja": {
+    "tabs": [
+      "AIアプリ",
+      "ゲーム",
+      "ソフトウェア",
+      "ハードウェア"
+    ],
+    "base": "参加者全員が対象",
+    "reasonBase": "未完了者ごとに主な理由を1件集計",
+    "reasons": "中断の理由",
+    "cases": [
+      {
+        "title": "ストアで協力プレイの魅力は伝わるか？",
+        "headline": "16人中7人が体験版をインストールしませんでした。",
+        "brief": "海外スタジオが韓国語の紹介ページを検証します。",
+        "method": "協力ゲームを好む韓国のPC利用者がページを見て導入を判断します。",
+        "observation": "物語の映像を飛ばし、友人との役割分担を探していました。",
+        "advice": "冒頭で2人が一緒に謎を解く場面を見せ、対応言語と人数を明記します。",
+        "next": "映像別にルールの理解度と導入率を比べます。",
+        "steps": [
+          "ストア閲覧",
+          "動画再生",
+          "体験版選択",
+          "導入完了"
+        ],
+        "before": "冒険を始めよう",
+        "after": "友達と2人で謎を解こう",
+        "actions": [
+          [
+            "役割が不明",
+            "冒頭10秒に操作映像",
+            "役割の理解度"
+          ],
+          [
+            "言語が不明",
+            "対応言語を明記",
+            "確認時間"
+          ],
+          [
+            "人数が不明",
+            "2人必須と表示",
+            "人数の正答率"
+          ]
+        ]
+      },
+      {
+        "title": "同僚の招待が進まない理由は？",
+        "headline": "15人中9人が招待を送りました。",
+        "brief": "韓国企業の試用時にチーム設定が遅れる理由を探ります。",
+        "method": "管理者に編集権限で同僚を招待してもらいます。",
+        "observation": "編集できるか確認するため設定画面に戻りました。",
+        "advice": "役割別の操作と送信先を表示します。",
+        "next": "初回の正答率と所要時間を比較します。",
+        "steps": [
+          "登録",
+          "プロジェクト作成",
+          "招待画面",
+          "送信"
+        ],
+        "before": "メンバー",
+        "after": "編集者・文書を編集可能",
+        "actions": [
+          [
+            "権限が曖昧",
+            "操作例を表示",
+            "選択精度"
+          ],
+          [
+            "招待が見つからない",
+            "上部に配置",
+            "発見時間"
+          ],
+          [
+            "宛先が不安",
+            "宛先を確認",
+            "送信前の離脱率"
+          ]
+        ]
+      },
+      {
+        "title": "スマートセンサーを一人で設置できるか？",
+        "headline": "12人中7人が自力で測定値を確認しました。",
+        "brief": "韓国語の説明書とアプリを検証します。",
+        "method": "初心者が開封から初回測定まで進めます。",
+        "observation": "遅い点滅を接続待ちと誤解して検索を繰り返しました。",
+        "advice": "説明書とアプリで点滅の速さを同じ図で示します。",
+        "next": "自力完了率と初回測定までの時間を比較します。",
+        "steps": [
+          "開封",
+          "アプリ起動",
+          "接続",
+          "測定値確認"
+        ],
+        "before": "ランプを確認",
+        "after": "速く点滅したら接続",
+        "actions": [
+          [
+            "表示の誤解",
+            "点滅の図解",
+            "初回接続率"
+          ],
+          [
+            "権限が不明",
+            "検索目的を説明",
+            "離脱率"
+          ],
+          [
+            "待ち時間不明",
+            "進捗表示",
+            "再試行回数"
+          ]
+        ]
+      }
+    ]
+  },
+  "zh-CN": {
+    "tabs": [
+      "AI 应用",
+      "游戏",
+      "软件",
+      "硬件"
+    ],
+    "base": "以全体参与者为基数",
+    "reasonBase": "每位未完成者一个主要原因",
+    "reasons": "未完成原因",
+    "cases": [
+      {
+        "title": "商店页面能说明合作玩法吗？",
+        "headline": "16人中有7人未完成试玩版安装。",
+        "brief": "海外工作室想验证韩语商店介绍的效果。",
+        "method": "韩国合作游戏玩家浏览页面并自行决定是否安装。",
+        "observation": "玩家跳过故事背景，寻找两人的分工。",
+        "advice": "开头展示两人解谜，在安装按钮旁标注语言和人数。",
+        "next": "比较两版视频的规则理解度和安装率。",
+        "steps": [
+          "访问商店",
+          "播放视频",
+          "选择试玩",
+          "完成安装"
+        ],
+        "before": "开始冒险",
+        "after": "和朋友一起解谜",
+        "actions": [
+          [
+            "分工不清",
+            "前10秒展示玩法",
+            "分工理解率"
+          ],
+          [
+            "语言不明",
+            "列出支持语言",
+            "查找时间"
+          ],
+          [
+            "人数不明",
+            "注明需两人",
+            "人数答对率"
+          ]
+        ]
+      },
+      {
+        "title": "为什么邀请同事时会中断？",
+        "headline": "15位管理员中9位发出了邀请。",
+        "brief": "了解韩国企业试用时组建团队缓慢的原因。",
+        "method": "让管理员创建项目并邀请一名可编辑的同事。",
+        "observation": "用户返回设置确认成员能否修改文档。",
+        "advice": "说明各角色可执行的操作，发送前显示收件人。",
+        "next": "比较首次权限选择正确率和耗时。",
+        "steps": [
+          "注册",
+          "创建项目",
+          "打开邀请",
+          "发出邀请"
+        ],
+        "before": "成员",
+        "after": "编辑者 · 可修改文档",
+        "actions": [
+          [
+            "权限不清",
+            "展示操作示例",
+            "选择正确率"
+          ],
+          [
+            "入口难找",
+            "移至顶部",
+            "查找耗时"
+          ],
+          [
+            "担心发错",
+            "预览收件人",
+            "发送前退出率"
+          ]
+        ]
+      },
+      {
+        "title": "用户能独立安装智能传感器吗？",
+        "headline": "12人中7人独立查看了首次读数。",
+        "brief": "厂商希望验证韩语说明书与应用是否足够。",
+        "method": "观察新手从开箱到连接手机并读取数据。",
+        "observation": "用户把慢闪误认为可连接状态，反复搜索。",
+        "advice": "在应用和说明书中统一展示快闪和慢闪。",
+        "next": "复测独立完成率与首次读数耗时。",
+        "steps": [
+          "开箱",
+          "打开应用",
+          "连接设备",
+          "查看读数"
+        ],
+        "before": "检查指示灯",
+        "after": "快速闪烁时连接",
+        "actions": [
+          [
+            "误解灯号",
+            "图示闪烁速度",
+            "首次连接成功率"
+          ],
+          [
+            "不清楚权限用途",
+            "解释设备搜索",
+            "权限页退出率"
+          ],
+          [
+            "等待时间不明",
+            "显示测量进度",
+            "重复尝试次数"
+          ]
+        ]
+      }
+    ]
+  },
+  "zh-TW": {
+    "tabs": [
+      "AI 應用",
+      "遊戲",
+      "軟體",
+      "硬體"
+    ],
+    "base": "以全體參與者為基準",
+    "reasonBase": "每位未完成者一個主要原因",
+    "reasons": "未完成原因",
+    "cases": [
+      {
+        "title": "商店頁面能說明合作玩法嗎？",
+        "headline": "16人中有7人未完成試玩版安裝。",
+        "brief": "海外工作室想驗證韓文商店介紹的效果。",
+        "method": "韓國合作遊戲玩家瀏覽頁面並自行決定是否安裝。",
+        "observation": "玩家跳過故事背景，尋找兩人的分工。",
+        "advice": "開頭展示兩人解謎，在安裝按鈕旁標示語言與人數。",
+        "next": "比較兩版影片的規則理解度與安裝率。",
+        "steps": [
+          "造訪商店",
+          "播放影片",
+          "選擇試玩",
+          "完成安裝"
+        ],
+        "before": "開始冒險",
+        "after": "和朋友一起解謎",
+        "actions": [
+          [
+            "分工不清",
+            "前10秒展示玩法",
+            "分工理解率"
+          ],
+          [
+            "語言不明",
+            "列出支援語言",
+            "查找時間"
+          ],
+          [
+            "人數不明",
+            "註明需兩人",
+            "人數答對率"
+          ]
+        ]
+      },
+      {
+        "title": "為什麼邀請同事時會中斷？",
+        "headline": "15位管理員中9位發出邀請。",
+        "brief": "了解韓國企業試用時建立團隊緩慢的原因。",
+        "method": "請管理員建立專案並邀請一名可編輯的同事。",
+        "observation": "使用者返回設定確認成員能否修改文件。",
+        "advice": "說明各角色可執行的操作，寄出前顯示收件人。",
+        "next": "比較首次權限選擇正確率與耗時。",
+        "steps": [
+          "註冊",
+          "建立專案",
+          "開啟邀請",
+          "寄出邀請"
+        ],
+        "before": "成員",
+        "after": "編輯者 · 可修改文件",
+        "actions": [
+          [
+            "權限不清",
+            "展示操作範例",
+            "選擇正確率"
+          ],
+          [
+            "入口難找",
+            "移至頂端",
+            "查找耗時"
+          ],
+          [
+            "擔心寄錯",
+            "預覽收件人",
+            "寄出前離開率"
+          ]
+        ]
+      },
+      {
+        "title": "使用者能獨立安裝智慧感測器嗎？",
+        "headline": "12人中7人獨立查看首次讀數。",
+        "brief": "廠商希望驗證韓文說明書與應用程式是否足夠。",
+        "method": "觀察新手從開箱到連接手機並讀取資料。",
+        "observation": "使用者把慢閃誤認為可連接狀態，反覆搜尋。",
+        "advice": "在應用程式和說明書統一展示快閃和慢閃。",
+        "next": "複測獨立完成率與首次讀數耗時。",
+        "steps": [
+          "開箱",
+          "開啟應用程式",
+          "連接裝置",
+          "查看讀數"
+        ],
+        "before": "檢查指示燈",
+        "after": "快速閃爍時連接",
+        "actions": [
+          [
+            "誤解燈號",
+            "圖示閃爍速度",
+            "首次連接成功率"
+          ],
+          [
+            "不清楚權限用途",
+            "解釋裝置搜尋",
+            "權限頁離開率"
+          ],
+          [
+            "等待時間不明",
+            "顯示測量進度",
+            "重複嘗試次數"
+          ]
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "tabs": [
+      "Appli IA",
+      "Jeu",
+      "Logiciel",
+      "Matériel"
+    ],
+    "base": "Tous les participants",
+    "reasonBase": "Un motif par abandon",
+    "reasons": "Motifs d’abandon",
+    "cases": [
+      {
+        "title": "La fiche explique-t-elle le jeu en coopération ?",
+        "headline": "7 joueurs sur 16 n’ont pas installé la démo.",
+        "brief": "Un studio évalue sa fiche coréenne.",
+        "method": "Des joueurs coréens décident de télécharger ou non la démo.",
+        "observation": "Un joueur avance la vidéo pour comprendre les rôles.",
+        "advice": "Ouvrir sur une énigme à deux et préciser langues et effectif.",
+        "next": "Comparer compréhension et installations selon la vidéo.",
+        "steps": [
+          "Visite",
+          "Vidéo lancée",
+          "Démo choisie",
+          "Installation"
+        ],
+        "before": "Partez à l’aventure",
+        "after": "Résolvez des énigmes à deux",
+        "actions": [
+          [
+            "Rôles flous",
+            "Montrer le jeu dès le début",
+            "Rôles compris"
+          ],
+          [
+            "Langues inconnues",
+            "Lister les langues",
+            "Temps de recherche"
+          ],
+          [
+            "Effectif inconnu",
+            "Préciser deux joueurs",
+            "Effectif compris"
+          ]
+        ]
+      },
+      {
+        "title": "Pourquoi hésiter à inviter un collègue ?",
+        "headline": "9 administrateurs sur 15 ont envoyé une invitation.",
+        "brief": "Une équipe SaaS étudie les essais en Corée.",
+        "method": "Inviter un collègue avec des droits de modification.",
+        "observation": "Une personne retourne aux réglages pour vérifier les droits.",
+        "advice": "Décrire chaque rôle et confirmer les destinataires.",
+        "next": "Comparer temps et exactitude des droits au premier essai.",
+        "steps": [
+          "Inscription",
+          "Projet créé",
+          "Invitation ouverte",
+          "Invitation envoyée"
+        ],
+        "before": "Membre",
+        "after": "Éditeur · Peut modifier",
+        "actions": [
+          [
+            "Droits flous",
+            "Illustrer chaque rôle",
+            "Bon choix"
+          ],
+          [
+            "Accès peu visible",
+            "Placer en haut",
+            "Temps de recherche"
+          ],
+          [
+            "Destinataire incertain",
+            "Afficher un aperçu",
+            "Abandons avant envoi"
+          ]
+        ]
+      },
+      {
+        "title": "Peut-on installer le capteur sans aide ?",
+        "headline": "7 personnes sur 12 ont lu la mesure seules.",
+        "brief": "Un fabricant évalue son guide coréen.",
+        "method": "Des novices associent le capteur au téléphone.",
+        "observation": "Le clignotement lent est pris pour le mode de connexion.",
+        "advice": "Illustrer les deux rythmes dans le guide et l’application.",
+        "next": "Comparer autonomie et délai de première mesure.",
+        "steps": [
+          "Déballage",
+          "Appli ouverte",
+          "Connexion",
+          "Mesure lue"
+        ],
+        "before": "Vérifiez le voyant",
+        "after": "Connectez au clignotement rapide",
+        "actions": [
+          [
+            "Voyant mal compris",
+            "Illustrer le rythme",
+            "Succès au premier essai"
+          ],
+          [
+            "Autorisation confuse",
+            "Expliquer la détection",
+            "Abandons"
+          ],
+          [
+            "Attente inconnue",
+            "Montrer la progression",
+            "Nouvelles tentatives"
+          ]
+        ]
+      }
+    ]
+  },
+  "de": {
+    "tabs": [
+      "KI-App",
+      "Spiel",
+      "Software",
+      "Hardware"
+    ],
+    "base": "Alle Teilnehmenden",
+    "reasonBase": "Ein Hauptgrund je Abbruch",
+    "reasons": "Abbruchgründe",
+    "cases": [
+      {
+        "title": "Erklärt die Shopseite das Zusammenspiel?",
+        "headline": "7 von 16 Personen installierten die Demo nicht.",
+        "brief": "Ein Studio prüft seine koreanische Shopseite.",
+        "method": "Koreanische PC-Spieler entscheiden über die Installation.",
+        "observation": "Eine Person überspringt die Handlung, um die Rollen zu verstehen.",
+        "advice": "Zuerst ein Rätsel zu zweit zeigen, Sprachen und Spielerzahl nennen.",
+        "next": "Regelverständnis und Installationen je Video vergleichen.",
+        "steps": [
+          "Shop besucht",
+          "Video gestartet",
+          "Demo gewählt",
+          "Installiert"
+        ],
+        "before": "Abenteuer starten",
+        "after": "Löst Rätsel zu zweit",
+        "actions": [
+          [
+            "Rollen unklar",
+            "Spielablauf sofort zeigen",
+            "Rollenverständnis"
+          ],
+          [
+            "Sprachen unklar",
+            "Sprachen nennen",
+            "Suchzeit"
+          ],
+          [
+            "Spielerzahl unklar",
+            "Zwei Personen angeben",
+            "Richtige Spielerzahl"
+          ]
+        ]
+      },
+      {
+        "title": "Warum stockt die erste Einladung?",
+        "headline": "9 von 15 Admins sendeten eine Einladung.",
+        "brief": "Ein SaaS-Team prüft den Einstieg in Korea.",
+        "method": "Admins laden eine Person mit Schreibrechten ein.",
+        "observation": "Eine Person prüft die Rechte in den Einstellungen.",
+        "advice": "Rollen beschreiben und Empfänger vor Versand zeigen.",
+        "next": "Zeit und richtige Rechte beim ersten Versuch messen.",
+        "steps": [
+          "Registriert",
+          "Projekt erstellt",
+          "Einladung geöffnet",
+          "Gesendet"
+        ],
+        "before": "Mitglied",
+        "after": "Bearbeiter · Darf ändern",
+        "actions": [
+          [
+            "Rechte unklar",
+            "Beispiele geben",
+            "Rollenwahl"
+          ],
+          [
+            "Menü versteckt",
+            "Oben platzieren",
+            "Suchzeit"
+          ],
+          [
+            "Empfänger unklar",
+            "Vorschau zeigen",
+            "Abbruchrate"
+          ]
+        ]
+      },
+      {
+        "title": "Gelingt die Sensoreinrichtung allein?",
+        "headline": "7 von 12 Personen sahen den Messwert ohne Hilfe.",
+        "brief": "Ein Hersteller prüft die koreanische Anleitung.",
+        "method": "Neulinge verbinden den Sensor mit dem Handy.",
+        "observation": "Langsames Blinken wurde als Kopplungsmodus verstanden.",
+        "advice": "Beide Blinkfolgen in Anleitung und App zeigen.",
+        "next": "Erfolg ohne Hilfe und Zeit bis zum Messwert messen.",
+        "steps": [
+          "Ausgepackt",
+          "App geöffnet",
+          "Gekoppelt",
+          "Messwert gesehen"
+        ],
+        "before": "Licht prüfen",
+        "after": "Bei schnellem Blinken koppeln",
+        "actions": [
+          [
+            "Signal missverstanden",
+            "Blinkfolge zeigen",
+            "Erste Kopplung"
+          ],
+          [
+            "Zugriff unklar",
+            "Gerätesuche erklären",
+            "Abbrüche"
+          ],
+          [
+            "Wartezeit unklar",
+            "Fortschritt zeigen",
+            "Wiederholungen"
+          ]
+        ]
+      }
+    ]
+  }
+}

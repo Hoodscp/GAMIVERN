@@ -108,13 +108,13 @@
       "Preferred language",
       "Research question"
     ],
-    "study": "After losing a boss fight, how do I try again?",
+    "study": "Why hesitate to try an AI meeting assistant in Korea?",
     "report": [
-      "The task|We asked a first-time player to face the first boss on a phone. After the loss, we watched without giving hints.",
-      "What happened|The player thought “Continue” would move the story forward and returned to the lobby instead. To reach the same boss, they had to find the stage again.",
-      "Why fix this first?|A one-tap retry turned into a search through menus, breaking the rhythm of the game.",
-      "Suggested change|Make “Retry boss fight” the main action on the results screen. Put “Return to lobby” underneath.",
-      "How to check the fix|Watch whether new players retry on their first tap without help. This example uses no real client data."
+      "Client question|An overseas AI startup preparing to launch in Korea wants to know what local teams need to see before trying its app.",
+      "Research approach|In this scenario, Korean office workers who take meeting notes explore the Korean landing page and trial while explaining how they decide whether to use it at work.",
+      "What we observed|A participant clicked “Start free” but stopped at the recording upload. Before sharing company material, they wanted to see how the app captured names and deadlines spoken in Korean.",
+      "Launch recommendation|Pair a fictional Korean recording with its summary, highlighting owners and due dates. Let people explore it before using their own file. Explain file retention and deletion before upload.",
+      "Next test|Compare trial completion and reasons for stopping with and without the preview. This fictional example contains no actual study results."
     ],
     "invitation": "Invitations follow review. Assignments and payment are not guaranteed. Recording requires separate consent.",
     "warning": "Do not include private builds or keys.",
@@ -123,9 +123,9 @@
     "instructions": "Send the draft from your email app. This page does not save entries.",
     "draft": "Open email draft",
     "top": "Back to top",
-    "sampleNote": "Fictional example · Mobile game",
-    "before": "Continue",
-    "after": "Retry boss fight",
+    "sampleNote": "Illustrative report · Korea launch",
+    "before": "Start free",
+    "after": "Preview sample meeting notes",
     "headline": "Tell us about your first try.",
     "testIntro": "Got lost on a level or spent a minute looking for a button? Those moments help developers decide what to change.",
     "guide": [
@@ -147,7 +147,31 @@
       ]
     ],
     "apply": "Apply to be a tester",
-    "focus": "User testing and market research in Korea"
+    "focus": "User testing and market research in Korea",
+    "lead": "Before launching in Korea, find out which feature needs work or why buyers hesitate at your price. Start with one demo and one decision.",
+    "scope": "What can you commission?",
+    "output": "Deliverable",
+    "results": [
+      "An issue log with the affected screens, steps to reproduce each problem and a suggested fix order.",
+      "A competitor price and feature comparison, plus interview notes on what holds buyers back.",
+      "A review sheet pairing original copy with suggested edits and reasons, plus screens with clipped text.",
+      "Draft copy for Korean communities and store pages, plus a plan to measure response by channel.",
+      "A launch schedule balancing testing, localization and outreach against budget, with criteria for local partners."
+    ],
+    "phases": [
+      "We agree on the people to recruit, sample size and decision to make. We confirm costs, timing, deliverables and confidentiality before collecting materials.",
+      "We recruit participants and observe real tasks. For an AI app, we might track where users rewrite Korean output. We record only with permission.",
+      "We separate actions from possible causes, rank issues by impact and review the report with you. Together we choose what to retest in the next release."
+    ],
+    "why": "Why we work with small teams",
+    "principle": "For a solo developer, a week spent preparing a local launch is also a week that could go toward a new feature. We start by asking which decision the research could change. For pricing, we compare alternatives and buying motives. For onboarding, we watch where people stop.",
+    "examples": [
+      "Can someone signing up in Korean finish a first task unaided?",
+      "Where do first-time players leave the tutorial?",
+      "What do people double-check before using Korean AI output at work?",
+      "Which setup difficulties affect the decision to buy?"
+    ],
+    "exampleLabel": "Questions teams might ask"
   },
   "ko": {
     "project": "프로젝트 협의",
@@ -258,13 +282,13 @@
       "연락 언어",
       "확인하고 싶은 문제"
     ],
-    "study": "보스전에서 졌을 때, 어떻게 다시 도전할까요?",
+    "study": "한국 직장인은 왜 AI 회의록 앱의 무료 체험을 망설일까?",
     "report": [
-      "테스트 방법|처음 플레이하는 사람에게 스마트폰으로 첫 보스전을 진행해 달라고 했습니다. 패배한 뒤에는 조작법을 알려주지 않고 지켜봤습니다.",
-      "실제로 누른 버튼|플레이어는 ‘계속하기’가 다음 화면으로 넘어가는 버튼이라고 생각해 로비로 나갔습니다. 같은 보스를 찾으려면 스테이지를 다시 선택해야 했습니다.",
-      "먼저 고칠 이유|한 번만 누르면 될 재도전이 메뉴 탐색으로 이어집니다. 다음 플레이를 시작하기도 전에 흐름이 끊깁니다.",
-      "제안하는 문구|결과 화면에 ‘보스전 다시 도전’을 크게 표시하고, ‘로비로 나가기’는 아래에 따로 둡니다.",
-      "수정 후 확인할 점|다른 초보 플레이어가 도움 없이 첫 클릭으로 재도전하는지 봅니다. 설명을 위한 예시이며 실제 고객의 테스트 결과는 아닙니다."
+      "의뢰 배경|해외 AI 스타트업이 한국 출시를 앞두고, 첫 화면에서 어떤 정보를 보여줘야 사용자가 제품을 써볼지 물었습니다.",
+      "조사 방법|평소 회의록을 작성하는 국내 직장인에게 한국어 소개 페이지와 체험 화면을 보여주고, 실제 업무에 쓸지 판단하는 과정을 관찰하는 상황을 가정했습니다.",
+      "관찰한 행동|참여자는 ‘무료로 시작하기’를 눌렀지만 녹음 파일을 올리라는 화면에서 멈췄습니다. 회사 자료를 올리기 전에 한국어로 말한 담당자 이름과 마감일이 어떻게 정리되는지 확인하고 싶어 했습니다.",
+      "출시 전 권고|첫 화면에서 가상의 한국어 회의 음성과 요약 결과를 함께 보여주세요. 담당자와 기한이 표시된 예시를 본 뒤 본인 파일로 체험할 수 있게 하고, 업로드 전에 파일 보관·삭제 방식을 안내하세요.",
+      "다음 검증|기존 화면과 예시를 추가한 화면에서 체험을 완료한 비율과 중단 이유를 비교합니다. 이 사례는 보고서 형식을 설명하기 위한 예시이며 실제 조사 결과가 아닙니다."
     ],
     "invitation": "검토 후 적합한 프로젝트에 초대합니다. 배정과 보상은 보장되지 않으며 녹화 동의는 별도로 받습니다.",
     "warning": "비공개 빌드나 키는 기재하지 마세요.",
@@ -273,9 +297,9 @@
     "instructions": "메일 앱에서 직접 발송해야 합니다. 이 페이지에는 저장되지 않습니다.",
     "draft": "이메일 초안 열기",
     "top": "맨 위로",
-    "sampleNote": "가상 사례 · 모바일 게임",
-    "before": "계속하기",
-    "after": "보스전 다시 도전",
+    "sampleNote": "가상 보고서 · 한국 시장 출시 전 조사",
+    "before": "무료로 시작하기",
+    "after": "예시 회의록 먼저 보기",
     "headline": "처음 써본 순간을 들려주세요.",
     "testIntro": "게임을 하다가 길을 잃었거나 앱에서 버튼을 한참 찾았다면, 바로 그 경험이 개발팀에 도움이 됩니다.",
     "guide": [
@@ -297,7 +321,31 @@
       ]
     ],
     "apply": "테스터 지원하기",
-    "focus": "한국 사용자 테스트와 시장 조사"
+    "focus": "한국 사용자 테스트와 시장 조사",
+    "lead": "한국 출시를 앞두고 어떤 기능을 먼저 고쳐야 할지, 지금 가격으로 고객을 설득할 수 있을지 함께 확인합니다. 데모 한 개와 질문 하나로도 시작할 수 있습니다.",
+    "scope": "어떤 일을 맡길 수 있나요?",
+    "output": "결과물",
+    "results": [
+      "첫 실행부터 핵심 작업까지 막힌 화면과 재현 순서, 수정 우선순위를 정리한 이슈 목록",
+      "경쟁 제품별 가격·기능 비교표와 고객이 구매를 망설인 이유를 담은 인터뷰 요약",
+      "원문과 수정안, 수정 이유를 나란히 정리한 검수표와 글자가 잘리는 화면 목록",
+      "한국 커뮤니티와 스토어에 맞춘 소개 문구 초안, 채널별 반응을 확인할 캠페인 계획",
+      "테스트와 현지화, 홍보를 예산에 맞춰 배치한 출시 일정표와 현지 파트너 후보 선정 기준"
+    ],
+    "phases": [
+      "제품 단계와 목표 시장을 듣고 어떤 사용자를 몇 명 만날지 정합니다. 견적서에 일정, 결과물, 기밀 유지 범위를 명시하고 합의한 뒤 자료를 받습니다.",
+      "참가자를 모집해 실제 작업을 맡깁니다. 예를 들어 AI 앱에서는 한국어로 입력한 내용을 사용자가 어디서 다시 고치는지 관찰합니다. 녹화는 동의한 범위에서만 진행합니다.",
+      "사용자가 한 행동과 원인에 대한 해석을 구분하고, 영향이 큰 문제부터 설명합니다. 보고서를 함께 검토한 뒤 다음 버전에서 다시 확인할 항목을 정합니다."
+    ],
+    "why": "작은 팀과 일하는 이유",
+    "principle": "개발자가 한 명인 팀에게 번역과 출시 준비에 쓰는 한 주는 새 기능을 만들 수 있는 시간이기도 합니다. 그래서 첫 상담에서 “이번 조사 결과에 따라 어떤 결정을 바꾸실 건가요?”라고 묻습니다. 답이 가격이라면 경쟁 제품과 구매 이유를, 첫 사용 경험이라면 사용자가 멈춘 화면을 먼저 살펴봅니다.",
+    "examples": [
+      "한국어로 가입한 사용자가 도움 없이 첫 작업을 마칠 수 있을까?",
+      "처음 플레이하는 사람이 튜토리얼을 끝내기 전에 어디서 나갈까?",
+      "한국어 결과물을 업무에 쓰기 전에 어떤 부분을 다시 확인할까?",
+      "설치 과정의 어떤 불편이 구매 결정에 영향을 줄까?"
+    ],
+    "exampleLabel": "팀별 의뢰 질문 예시"
   },
   "ja": {
     "project": "プロジェクト相談",
@@ -408,13 +456,13 @@
       "希望言語",
       "調査課題"
     ],
-    "study": "ボス戦に負けたら、どうやって再挑戦する？",
+    "study": "韓国の会社員がAI議事録アプリの無料体験をためらう理由は？",
     "report": [
-      "テスト方法|初めて遊ぶ人にスマホで最初のボスと戦ってもらい、負けた後はヒントを出さずに観察しました。",
-      "プレイヤーの行動|「続ける」は物語を進める操作だと思い、ロビーへ戻りました。同じボスと戦うにはステージを選び直す必要がありました。",
-      "優先する理由|一度のタップで済む再挑戦がメニュー探しになり、ゲームの流れが途切れます。",
-      "改善案|「ボス戦に再挑戦」を目立たせ、その下に「ロビーに戻る」を置きます。",
-      "確認方法|別の初心者が最初のタップで再挑戦できるか確認します。実際の顧客データは含みません。"
+      "依頼内容|韓国での提供を控えた海外のAI企業から、利用者が試す前に必要とする情報を知りたいという相談を受けました。",
+      "調査方法|議事録を作成する韓国の会社員に韓国語の紹介ページと体験画面を見てもらい、業務で使うか判断する過程を観察する想定です。",
+      "観察|参加者は録音のアップロード画面で止まりました。社内資料を渡す前に、韓国語で話した担当者名と期限がどう記録されるか確認したかったのです。",
+      "提案|架空の韓国語の会議音声と担当者・期限を含む要約を先に提示します。アップロード前に保存と削除の仕組みを説明します。",
+      "次の検証|例の有無で体験完了率と中断理由を比較します。これは架空の事例です。"
     ],
     "invitation": "審査後にご案内します。参加や報酬の保証はありません。録画には別途同意が必要です。",
     "warning": "非公開ビルドやキーは記入しないでください。",
@@ -423,9 +471,9 @@
     "instructions": "メールアプリから送信してください。このページには保存されません。",
     "draft": "メールの下書きを開く",
     "top": "ページ上部へ",
-    "sampleNote": "架空の例 · モバイルゲーム",
-    "before": "続ける",
-    "after": "ボス戦に再挑戦",
+    "sampleNote": "架空の調査報告 · 韓国市場",
+    "before": "無料で始める",
+    "after": "議事録の例を見る",
     "headline": "初めて使った感想を聞かせてください。",
     "testIntro": "ゲームで道に迷ったり、アプリでボタンを探した経験が開発に役立ちます。",
     "guide": [
@@ -447,7 +495,31 @@
       ]
     ],
     "apply": "テスターに応募する",
-    "focus": "韓国でのユーザーテストと市場調査"
+    "focus": "韓国でのユーザーテストと市場調査",
+    "lead": "韓国での発売前に、優先して直す機能や購入をためらう理由を調べます。デモと一つの質問から始められます。",
+    "scope": "ご依頼いただける内容",
+    "output": "成果物",
+    "results": [
+      "問題のある画面、再現手順、修正の優先順位をまとめた一覧。",
+      "競合の価格・機能比較表と購入をためらう理由の聞き取り記録。",
+      "原文、修正案、理由を併記した校正表と文字が切れる画面の一覧。",
+      "韓国のコミュニティやストア向けの紹介文案と媒体ごとの反応を測る計画。",
+      "予算に合わせた検証、翻訳、広報の日程と現地パートナーの選定基準。"
+    ],
+    "phases": [
+      "対象者と人数を決め、費用、日程、成果物、機密保持の条件を合意してから資料を受け取ります。",
+      "参加者を募り、実際の操作を観察します。AIアプリなら韓国語の出力をどこで直すかを確認します。録画は同意の範囲内です。",
+      "行動と原因の仮説を分け、影響順に報告します。次のバージョンで再確認する項目を一緒に決めます。"
+    ],
+    "why": "小さなチームと働く理由",
+    "principle": "個人開発者にとって、海外展開に使う一週間は新機能にも使える時間です。まず調査で変わる判断を伺います。価格なら競合と購入理由を、初回体験なら操作が止まった画面を調べます。",
+    "examples": [
+      "韓国語で登録した人が自力で最初の作業を終えられるか？",
+      "初心者はチュートリアルのどこで離脱するか？",
+      "韓国語の出力を仕事に使う前に何を確認するか？",
+      "導入時のどんな手間が購入判断に影響するか？"
+    ],
+    "exampleLabel": "チーム別の相談例"
   },
   "zh-CN": {
     "project": "洽谈项目",
@@ -558,13 +630,13 @@
       "首选语言",
       "调研问题"
     ],
-    "study": "挑战首领失败后，怎样重试？",
+    "study": "韩国上班族为何犹豫是否试用 AI 会议记录应用？",
     "report": [
-      "测试任务|让新玩家在手机上挑战第一个首领，失败后不给提示，观察下一步操作。",
-      "玩家行为|玩家以为“继续”会推进剧情，于是返回大厅，不得不重新查找关卡。",
-      "为何优先改进|原本一次点击就能重试，现在需要翻找菜单，游戏节奏被打断。",
-      "改进建议|突出显示“重新挑战首领”，下方单独放置“返回大厅”。",
-      "如何验证|观察其他新玩家能否在没有提示时第一次就点对。此示例不含真实客户数据。"
+      "客户问题|海外 AI 初创公司计划在韩国上线，想知道用户试用前需要看到哪些信息。",
+      "调研方法|假设邀请负责会议记录的韩国职员浏览韩语介绍页和试用界面，观察他们如何判断产品是否适合工作。",
+      "观察|参与者点击免费试用后停在录音上传页。他想在分享公司资料前了解应用如何整理韩语对话中的负责人姓名和截止日期。",
+      "上线建议|先展示虚构的韩语会议录音及摘要，突出负责人和期限。上传前说明文件保存和删除方式。",
+      "后续验证|比较有无示例时的试用完成率和中断原因。本例不含真实调研结果。"
     ],
     "invitation": "审核后按需邀请，不保证参与或报酬。录像需另行同意。",
     "warning": "请勿填写非公开版本或密钥。",
@@ -573,9 +645,9 @@
     "instructions": "请在邮件应用中发送，本页不保存信息。",
     "draft": "打开邮件草稿",
     "top": "返回顶部",
-    "sampleNote": "虚构示例 · 手机游戏",
-    "before": "继续",
-    "after": "重新挑战首领",
+    "sampleNote": "虚构报告 · 韩国市场调研",
+    "before": "免费开始",
+    "after": "先看会议记录示例",
     "headline": "说说你第一次使用的体验。",
     "testIntro": "在游戏里迷路，或在应用中找不到按钮？这些经历能帮助开发者改进产品。",
     "guide": [
@@ -597,7 +669,31 @@
       ]
     ],
     "apply": "申请成为测试员",
-    "focus": "韩国用户测试与市场调研"
+    "focus": "韩国用户测试与市场调研",
+    "lead": "在韩国上线前，找出优先改进的功能或买家对价格的顾虑。从一个演示版本和一个问题开始。",
+    "scope": "可以委托哪些工作？",
+    "output": "交付内容",
+    "results": [
+      "列出问题界面、重现步骤和修复优先级。",
+      "竞品价格和功能对比表，以及用户犹豫购买的原因摘要。",
+      "原文、修改建议、修改理由对照表和文字截断界面清单。",
+      "韩国社区与商店介绍文案草稿，以及各渠道反馈评估计划。",
+      "结合预算安排测试、本地化和推广的时间表及当地合作伙伴筛选标准。"
+    ],
+    "phases": [
+      "确定招募条件和人数，商定费用、时间、交付物和保密范围后接收资料。",
+      "招募用户并观察实际操作。例如使用 AI 应用时，观察用户会改写哪些韩语内容。录像须经同意。",
+      "区分用户行为和原因推测，按影响排序。一起审阅报告并确定下一版的复测项目。"
+    ],
+    "why": "为什么关注小团队",
+    "principle": "对独立开发者而言，准备海外上线的一周也可以用来开发新功能。因此我们先了解调研会改变哪项决定。定价问题看竞品与购买动机，首次体验问题看用户在哪个界面停下。",
+    "examples": [
+      "使用韩语注册后能独立完成首次任务吗？",
+      "新玩家会在教程的哪一步离开？",
+      "在工作中使用 AI 生成的韩语内容前需要复核什么？",
+      "安装中的哪些困难会影响购买决定？"
+    ],
+    "exampleLabel": "团队委托问题示例"
   },
   "zh-TW": {
     "project": "洽談專案",
@@ -708,13 +804,13 @@
       "偏好語言",
       "研究問題"
     ],
-    "study": "打輸頭目後，怎麼重新挑戰？",
+    "study": "韓國上班族為何猶豫是否試用 AI 會議紀錄工具？",
     "report": [
-      "測試任務|請新玩家用手機挑戰第一個頭目，失敗後不給提示，觀察下一步操作。",
-      "玩家行為|玩家以為「繼續」會推進劇情，於是返回大廳，必須重新尋找關卡。",
-      "優先改善的理由|原本點一下就能重試，現在得翻找選單，打斷遊戲節奏。",
-      "改善建議|醒目顯示「重新挑戰頭目」，下方另放「返回大廳」。",
-      "如何驗證|觀察其他新玩家能否在沒有提示時第一次就點對。此範例不含真實客戶資料。"
+      "客戶問題|海外 AI 新創公司準備在韓國推出產品，希望了解使用者試用前需要哪些資訊。",
+      "研究方法|假設邀請負責會議紀錄的韓國上班族瀏覽韓文介紹頁和試用畫面，觀察他們如何判斷產品是否適合工作。",
+      "觀察|參與者點選免費試用後停在錄音上傳頁。他想先了解工具如何整理韓語對話中的負責人姓名和截止日期，再決定是否分享公司資料。",
+      "上市建議|先展示虛構的韓語會議錄音及摘要，標出負責人和期限。上傳前說明檔案保存和刪除方式。",
+      "後續驗證|比較有無範例時的試用完成率和中斷原因。本例不含真實調查結果。"
     ],
     "invitation": "審核後視需求邀請，不保證參與或報酬。錄影須另行同意。",
     "warning": "請勿填寫非公開版本或金鑰。",
@@ -723,9 +819,9 @@
     "instructions": "請在郵件應用程式中寄出，本頁不儲存資料。",
     "draft": "開啟郵件草稿",
     "top": "回到頂端",
-    "sampleNote": "虛構範例 · 手機遊戲",
-    "before": "繼續",
-    "after": "重新挑戰頭目",
+    "sampleNote": "虛構報告 · 韓國市場調查",
+    "before": "免費開始",
+    "after": "先看會議紀錄範例",
     "headline": "分享你第一次使用的感受。",
     "testIntro": "在遊戲裡迷路，或在應用程式裡找不到按鈕？這些經驗能協助開發者改善產品。",
     "guide": [
@@ -747,7 +843,31 @@
       ]
     ],
     "apply": "申請成為測試者",
-    "focus": "韓國使用者測試與市場調查"
+    "focus": "韓國使用者測試與市場調查",
+    "lead": "在韓國上市前，找出優先改善的功能或買家對價格的疑慮。從一個展示版本和一個問題開始。",
+    "scope": "可以委託哪些工作？",
+    "output": "交付內容",
+    "results": [
+      "列出問題畫面、重現步驟及修正優先順序。",
+      "競品價格與功能比較表，以及使用者猶豫購買的原因摘要。",
+      "原文、修改建議、修改理由對照表和文字截斷畫面清單。",
+      "韓國社群與商店介紹文案草稿，以及各通路回饋評估計畫。",
+      "依預算安排測試、在地化和推廣的時程表及當地合作夥伴篩選標準。"
+    ],
+    "phases": [
+      "確定招募條件和人數，議定費用、時程、交付內容和保密範圍後接收資料。",
+      "招募使用者並觀察實際操作。例如使用 AI 應用程式時，觀察使用者會改寫哪些韓文內容。錄影須經同意。",
+      "區分使用者行為和原因推測，依影響排序。共同檢視報告並確定下一版的複測項目。"
+    ],
+    "why": "為什麼關注小團隊",
+    "principle": "對獨立開發者而言，準備海外上市的一週也可以用來開發新功能。因此我們先了解研究會改變哪項決策。定價問題看競品與購買動機，初次體驗則看使用者在哪個畫面停下。",
+    "examples": [
+      "以韓文註冊後能獨立完成首次任務嗎？",
+      "新玩家會在教學的哪一步離開？",
+      "在工作中使用 AI 產出的韓文內容前需要複核什麼？",
+      "安裝時的哪些困難會影響購買決定？"
+    ],
+    "exampleLabel": "團隊委託問題範例"
   },
   "fr": {
     "project": "Parler du projet",
@@ -858,13 +978,13 @@
       "Langue souhaitée",
       "Question de recherche"
     ],
-    "study": "Comment réessayer après avoir perdu contre le boss ?",
+    "study": "Pourquoi hésiter à essayer un assistant de réunion IA en Corée ?",
     "report": [
-      "Le test|Une personne découvre le jeu sur téléphone. Après sa défaite contre le premier boss, nous observons la suite sans donner d’indice.",
-      "Le choix|Pensant que « Continuer » ferait avancer le récit, elle retourne au salon et doit retrouver le niveau.",
-      "Pourquoi intervenir ?|Au lieu de réessayer en un geste, il faut parcourir les menus. Le rythme est rompu.",
-      "Proposition|Mettre « Réaffronter le boss » en avant, puis « Retour au salon » en dessous.",
-      "Vérification|Observer si de nouveaux joueurs réessaient dès le premier geste sans aide. Cet exemple ne contient aucune donnée client."
+      "Question du client|Une startup étrangère prépare son lancement en Corée. Que faut-il montrer avant le premier essai ?",
+      "Méthode|Dans ce scénario, des salariés coréens chargés des comptes rendus consultent la page en coréen et expliquent comment ils évaluent le produit.",
+      "Observation|Une personne s’arrête au moment d’envoyer son enregistrement. Avant de partager un fichier interne, elle veut voir comment les noms et les échéances sont extraits des échanges en coréen.",
+      "Conseil|Présenter une réunion fictive en coréen et sa synthèse avec les responsables et les dates. Expliquer la conservation et la suppression des fichiers avant l’envoi.",
+      "Vérification|Comparer les taux de finalisation et les motifs d’abandon avec et sans exemple. Ce cas est fictif."
     ],
     "invitation": "Invitations après examen, sans garantie de mission ni de rémunération. Tout enregistrement exige un accord distinct.",
     "warning": "Ne communiquez aucune version privée ni clé.",
@@ -873,9 +993,9 @@
     "instructions": "Envoyez le brouillon depuis votre messagerie. Cette page ne conserve aucune saisie.",
     "draft": "Ouvrir le brouillon",
     "top": "Haut de page",
-    "sampleNote": "Exemple fictif · Jeu mobile",
-    "before": "Continuer",
-    "after": "Réaffronter le boss",
+    "sampleNote": "Rapport fictif · Marché coréen",
+    "before": "Essai gratuit",
+    "after": "Voir un exemple de compte rendu",
     "headline": "Racontez votre première expérience.",
     "testIntro": "Un chemin difficile à trouver, un bouton introuvable ? Ces moments aident les équipes à améliorer leurs produits.",
     "guide": [
@@ -897,7 +1017,31 @@
       ]
     ],
     "apply": "Proposer ma candidature",
-    "focus": "Tests utilisateurs et études de marché en Corée"
+    "focus": "Tests utilisateurs et études de marché en Corée",
+    "lead": "Avant le lancement en Corée, identifiez la fonction à revoir ou les freins liés au prix. Une démo et une question suffisent pour commencer.",
+    "scope": "Que pouvez-vous nous confier ?",
+    "output": "Livrable",
+    "results": [
+      "Liste des écrans concernés, étapes de reproduction et ordre de correction proposé.",
+      "Comparatif des prix et fonctions, avec une synthèse des freins à l’achat.",
+      "Tableau des textes originaux, corrections motivées et écrans où le texte est tronqué.",
+      "Textes pour les communautés et boutiques coréennes et plan de mesure par canal.",
+      "Calendrier des tests, de la localisation et des campagnes selon le budget, avec critères de choix des partenaires."
+    ],
+    "phases": [
+      "Nous définissons le profil et le nombre de participants puis validons le prix, le calendrier, les livrables et la confidentialité avant tout partage.",
+      "Nous recrutons et observons les participants en situation. Pour une IA, nous relevons les passages en coréen qu’ils réécrivent. Tout enregistrement exige leur accord.",
+      "Nous distinguons les faits des hypothèses, classons les problèmes par impact et choisissons avec vous les points à vérifier lors de la prochaine version."
+    ],
+    "why": "Pourquoi les petites équipes ?",
+    "principle": "Pour une personne qui développe seule, une semaine de préparation au lancement pourrait servir à créer une fonction. Nous demandons quelle décision dépend de l’étude. Pour le prix, nous comparons les offres et les motifs d’achat. Pour la prise en main, nous repérons les blocages.",
+    "examples": [
+      "Peut-on finir la première tâche sans aide après une inscription en coréen ?",
+      "À quel moment les débutants quittent-ils le tutoriel ?",
+      "Que vérifie-t-on avant d’utiliser un texte généré en coréen au travail ?",
+      "Quelles difficultés d’installation freinent l’achat ?"
+    ],
+    "exampleLabel": "Exemples de questions"
   },
   "de": {
     "project": "Projekt anfragen",
@@ -1008,13 +1152,13 @@
       "Bevorzugte Sprache",
       "Forschungsfrage"
     ],
-    "study": "Wie versuche ich es nach einer Niederlage erneut?",
+    "study": "Was hält Beschäftigte in Korea vom Test eines KI-Protokolltools ab?",
     "report": [
-      "Aufgabe|Eine neue Testperson kämpft am Handy gegen den ersten Boss. Nach der Niederlage beobachten wir das Verhalten ohne Hinweise.",
-      "Beobachtung|Die Person glaubt, „Weiter“ würde die Geschichte fortsetzen, und geht zur Lobby. Dort muss sie die Spielstufe neu suchen.",
-      "Warum ist das wichtig?|Statt mit einem Tippen neu zu starten, muss die Person Menüs durchsuchen. Das unterbricht den Spielfluss.",
-      "Vorschlag|„Erneut gegen den Boss kämpfen“ hervorheben und „Zur Lobby“ darunter platzieren.",
-      "Erfolg prüfen|Können neue Spieler beim ersten Tippen ohne Hilfe neu starten? Das Beispiel enthält keine echten Kundendaten."
+      "Kundenfrage|Ein ausländisches KI-Startup plant den Start in Korea. Welche Informationen benötigen Interessierte vor dem Test?",
+      "Methode|In diesem Szenario erkunden koreanische Beschäftigte, die Protokolle schreiben, die koreanische Produktseite und erklären ihre Entscheidung.",
+      "Beobachtung|Eine Testperson stoppt beim Hochladen der Aufnahme. Vor der Weitergabe interner Daten möchte sie sehen, wie das Tool Namen und Fristen aus koreanischen Gesprächen erfasst.",
+      "Empfehlung|Eine fiktive koreanische Aufnahme mit Zusammenfassung, Zuständigkeiten und Fristen zeigen. Vor dem Upload die Speicherung und Löschung erklären.",
+      "Nächster Test|Abschlussquoten und Abbruchgründe mit und ohne Beispiel vergleichen. Dieser Fall enthält keine echten Studienergebnisse."
     ],
     "invitation": "Einladung nach Prüfung. Keine Garantie für Einsätze oder Bezahlung. Aufnahmen erfordern gesonderte Zustimmung.",
     "warning": "Keine privaten Builds oder Schlüssel eintragen.",
@@ -1023,9 +1167,9 @@
     "instructions": "Senden Sie den Entwurf aus Ihrem E-Mail-Programm. Diese Seite speichert keine Eingaben.",
     "draft": "E-Mail-Entwurf öffnen",
     "top": "Nach oben",
-    "sampleNote": "Fiktives Beispiel · Handyspiel",
-    "before": "Weiter",
-    "after": "Erneut gegen den Boss kämpfen",
+    "sampleNote": "Fiktiver Bericht · Markteintritt in Korea",
+    "before": "Kostenlos starten",
+    "after": "Beispielprotokoll ansehen",
     "headline": "Wie war Ihr erster Versuch?",
     "testIntro": "Im Spiel verirrt oder lange nach einer Taste gesucht? Diese Erfahrungen helfen den Entwicklungsteams.",
     "guide": [
@@ -1047,6 +1191,30 @@
       ]
     ],
     "apply": "Jetzt bewerben",
-    "focus": "Nutzertests und Marktforschung in Korea"
+    "focus": "Nutzertests und Marktforschung in Korea",
+    "lead": "Vor dem Start in Korea klären wir, welche Funktion zuerst verbessert werden sollte oder warum Käufer beim Preis zögern. Eine Demo und eine Frage genügen.",
+    "scope": "Was können Sie beauftragen?",
+    "output": "Ergebnis",
+    "results": [
+      "Problemliste mit betroffenen Ansichten, Schritten zur Reproduktion und Prioritäten.",
+      "Preis- und Funktionsvergleich mit einer Übersicht über Kaufhindernisse aus Interviews.",
+      "Prüfliste mit Originaltext, Änderung, Begründung und Ansichten mit abgeschnittenem Text.",
+      "Textentwürfe für koreanische Communitys und Shops sowie ein Messplan je Kanal.",
+      "Zeitplan für Tests, Lokalisierung und Werbung im Budget sowie Auswahlkriterien für lokale Partner."
+    ],
+    "phases": [
+      "Wir bestimmen Zielgruppe und Teilnehmerzahl. Vor der Übergabe vereinbaren wir Kosten, Termine, Ergebnisse und Vertraulichkeit.",
+      "Wir rekrutieren und beobachten bei realen Aufgaben, etwa beim Überarbeiten koreanischer KI-Texte. Aufnahmen erfolgen nur mit Zustimmung.",
+      "Wir trennen Verhalten und vermutete Ursachen, ordnen Probleme nach Auswirkung und entscheiden gemeinsam, was im nächsten Release erneut getestet wird."
+    ],
+    "why": "Warum kleine Teams?",
+    "principle": "Wer allein entwickelt, könnte in einer Woche Markteinführung auch eine Funktion bauen. Deshalb fragen wir, welche Entscheidung von der Studie abhängt. Beim Preis prüfen wir Alternativen und Kaufmotive. Beim Einstieg suchen wir die Stelle, an der Nutzer stocken.",
+    "examples": [
+      "Gelingt die erste Aufgabe nach der Anmeldung auf Koreanisch ohne Hilfe?",
+      "Wo verlassen neue Spieler das Tutorial?",
+      "Was prüfen Beschäftigte vor dem Einsatz koreanischer KI-Texte?",
+      "Welche Installationsprobleme beeinflussen den Kauf?"
+    ],
+    "exampleLabel": "Beispielfragen nach Team"
   }
 }

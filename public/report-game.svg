@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480">
+<defs>
+<filter id="grain"><feTurbulence baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="face" x2=".7" y2="1"><stop stop-color="#fffef3"/><stop offset="1" stop-color="#c6cabe"/></linearGradient>
+<linearGradient id="side" x2="1" y2=".3"><stop stop-color="#687267"/><stop offset="1" stop-color="#b8bdae"/></linearGradient>
+<radialGradient id="crt"><stop stop-color="#36443e"/><stop offset="1" stop-color="#111815"/></radialGradient>
+<pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#111" opacity=".32" d="M0 0H4"/></pattern>
+<pattern id="vents" width="7" height="50" patternUnits="userSpaceOnUse"><rect width="4" height="49" rx="2" fill="#263029"/></pattern>
+
+</defs>
+<ellipse cx="308" cy="414" rx="196" ry="17" fill="#606962" opacity=".22" filter="url(#soft)"/>
+<g filter="url(#grain)" stroke="#1c2422" stroke-width="3" fill="url(#face)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M281 175C316 56 110 142 158 74S395 161 447 78" fill="none" stroke-width="7"/>
+<g transform="rotate(-9 300 260)">
+<rect x="141" y="132" width="80" height="56" rx="18" fill="url(#side)"/>
+<rect x="379" y="132" width="80" height="56" rx="18" fill="url(#side)"/>
+<path id="shell" d="M190 148H410Q471 148 490 220L515 337Q526 404 469 395Q448 391 399 318H201Q152 391 131 395Q74 404 85 337L110 220Q129 148 190 148Z" transform="translate(4 13)" fill="url(#side)"/>
+
+<path d="M190 148H410Q471 148 490 220L515 337Q526 404 469 395Q448 391 399 318H201Q152 391 131 395Q74 404 85 337L110 220Q129 148 190 148Z"/>
+<circle cx="190" cy="223" r="57" fill="#bfc5b9"/>
+<path d="M176 182h28v27h27v28h-27v27h-28v-27h-27v-28h27Z" fill="url(#crt)"/>
+<g fill="#d6542b"><circle cx="409" cy="186" r="16"/><circle cx="446" cy="222" r="16"/></g>
+<g fill="url(#crt)"><circle cx="409" cy="258" r="16"/><circle cx="372" cy="222" r="16"/></g>
+<path d="M273 205h14m26 0h14" stroke-width="9"/>
+<g fill="#737f75"><circle cx="250" cy="285" r="34"/><circle cx="350" cy="285" r="34"/></g>
+<g fill="url(#crt)"><circle cx="250" cy="280" r="26"/><circle cx="350" cy="280" r="26"/></g>
+<path d="M300 229v5" stroke="#c64a28" stroke-width="7"/>
+</g>
+<path d="M423 63v-9h24v9h10v24h-10v10h-10v10h-10v10h-10v-10h-10V97h-10V87h-10V63h10v-9h16v9Z" fill="#d6542b"/>
+</g></svg>

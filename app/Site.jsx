@@ -1,6 +1,11 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import Link from 'next/link'
+import Reports from './Report'
+import {Access,request,useSession} from './Access'
+import {projectKeys,testerKeys,policyVersion} from './fields'
+import intake from './intake.json'
 import copy from './copy.json'
 import { icons } from './icons'
 
@@ -8,7 +13,7 @@ const languages = {en:'English',ko:'한국어',ja:'日本語','zh-CN':'简体中
 const email = 'gamivern@gmail.com'
 
 function Brand(){
-  return <a className="brand" href="/"><span className="mark" aria-hidden="true"><img src="/img/logo.png" alt=""/><img src="/img/logo.png" alt=""/></span>GAMIVERN</a>
+  return <Link className="brand" href="/"><span className="mark" aria-hidden="true"><img src="/img/logo.png" alt=""/><img src="/img/logo.png" alt=""/></span>GAMIVERN</Link>
 }
 
 function Picker({locale, select}){
@@ -119,27 +124,61 @@ function ProductType({name,labels}){
   </div>
 }
 
-function Form({c,tester,locale}){
+function Form({c,tester,locale,job}){
+  const session=useSession()
+  const t=intake[locale]
+  const [busy,setBusy]=useState(false)
+  const [error,setError]=useState('')
+  const [receipt,setReceipt]=useState('')
+  const [disabled,setDisabled]=useState(null)
+  useEffect(()=>{request().then(data=>setDisabled(!data.enabled)).catch(err=>setDisabled(err.message==='setup'))},[])
+  if(receipt)return <p role="status">{t.success} <code>{receipt}</code></p>
+  if(disabled===null&&tester)return <p aria-busy="true">…</p>
+  if(disabled&&tester)return <><p>{t.setup}</p><a href={'mailto:'+email}>{email}</a></>
+  if(tester&&!session)return <><p>{t.login}</p><Access session={session} t={t}/></>
   const labels=options[locale]
   const fields=tester?c.testerFields:c.projectFields
-  function submit(e){
+  async function submit(e){
     e.preventDefault()
-    const body=Array.from(new FormData(e.currentTarget),([k,v])=>k+' — '+v.trim()).join('\n')
-    location.href='mailto:'+email+'?subject='+encodeURIComponent(tester?c.application:c.project)+'&body='+encodeURIComponent(body)
+    if(busy)return
+    const values=new FormData(e.currentTarget)
+    const keys=tester?testerKeys:projectKeys
+    const details=Object.fromEntries(fields.map((field,i)=>[keys[i],values.get(field)]))
+    const address=details.email
+    if(disabled){
+      const body=fields.map(name=>name+' — '+values.get(name)).join('\n')
+      location.href='mailto:'+email+'?subject='+encodeURIComponent(c.project)+'&body='+encodeURIComponent(body)
+      return
+    }
+    delete details.email
+    setBusy(true);setError('')
+    try{
+      const result=await request('',{
+        details,consent:values.get('consent'),website:values.get('website'),
+        ...(tester?{kind:'application',adult:values.has('adult'),recruitment_id:job?.id??null}:{kind:'inquiry',email:address})
+      },tester?session:null)
+      setReceipt(result.id)
+    }catch(err){setError(['closed','duplicate','setup','signin'].includes(err.message)?t[err.message]||t.login:t.error)}
+    finally{setBusy(false)}
   }
   return <form onSubmit={submit}>
+
+    {tester&&<strong>{job?.title||t.pool}</strong>}
     <p>{tester?c.invitation:c.warning}</p>
-    {fields.map((name,i)=>i===(tester?1:2)?<Address key={name} name={name} labels={labels}/>:!tester&&i===4?<ProductType key={name} name={name} labels={labels}/>:<label key={name}>{name}{i===8?
+    {fields.map((name,i)=>tester&&i===1?<p key={name}>{session.user.email}</p>:!tester&&i===2?<Address key={name} name={name} labels={labels}/>:!tester&&i===4?<ProductType key={name} name={name} labels={labels}/>:<label key={name}>{name}{i===8?
       <textarea name={name} required rows={4} maxLength={500} onInput={e=>e.target.setCustomValidity(e.target.value.trim()?'':name)}/>:
       <input name={name} required maxLength={100} pattern=".*\S.*" type="text"/>}</label>)}
-    {tester&&<label><input type="checkbox" required name={c.adult} value="✓"/> {c.adult}</label>}
-    <label><input type="checkbox" required name={c.consent} value="✓"/> {c.consent}</label>
-    <p>{c.instructions}</p>
-    <div className="actions"><button type="submit" className="btn primary">{c.draft}</button><a href={'mailto:'+email}>{email}</a></div>
+    {tester&&<label><input type="checkbox" required name="adult" value="✓"/> {c.adult}</label>}
+    <a href="/privacy" target="_blank" rel="noopener">{t.privacy} ↗</a>
+    <label><input type="checkbox" required name="consent" value={policyVersion}/> {t.consent}</label>
+    <input aria-hidden="true" className="trap" name="website" tabIndex={-1} autoComplete="off"/>
+    {disabled&&<p>{c.instructions}</p>}
+    {error&&<p role="alert">{error}</p>}
+    <div className="actions"><button type="submit" disabled={busy||disabled===null} className="btn primary">{busy?'…':disabled?c.draft:t.submit}</button><a href={'mailto:'+email}>{email}</a></div>
   </form>
 }
 
-function Panel({c,panel,setPanel,locale}){
+function Panel({c,panel,setPanel,locale,preview}){
   const ref=useRef(null)
   useEffect(()=>{
     const el=ref.current
@@ -149,26 +188,20 @@ function Panel({c,panel,setPanel,locale}){
       el.querySelector('button').focus()
     }
   },[panel])
-  const tester=panel==='tester'
-  return <dialog ref={ref} aria-labelledby="dialog-title" onClose={()=>setPanel(null)} onClick={e=>{
+  const tester=panel==='tester'||Boolean(panel?.id)
+  return <dialog ref={ref} aria-labelledby="dialog-title" onClose={()=>{if(!preview)sessionStorage.removeItem("gv.apply");setPanel(null)}} onClick={e=>{
     const r=ref.current.getBoundingClientRect()
     if(e.target===ref.current&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))ref.current.close()
   }}>
     <button id="close" aria-label="Close" onClick={()=>ref.current.close()}>×</button>
-    <Label>{panel==='report'?c.sampleNote:'GAMIVERN'}</Label>
-    <h2 id="dialog-title">{panel==='report'?c.study:tester?c.application:c.project}</h2>
-    {panel==='report'?<>
-      <Comparison c={c}/>
-      {c.report.map(line=>{const [title,body]=line.split('|');return <p key={title}><strong>{title}</strong><br/>{body}</p>})}
-      <Action onClick={()=>setPanel('project')}>{c.project}</Action>
-    </>:panel&&<Form locale={locale} tester={tester} c={c}/>}
+    <Label>GAMIVERN</Label>
+    <h2 id="dialog-title">{tester?c.application:c.project}</h2>
+    {preview&&tester?<DemoApplication job={panel}/>:panel&&<Form job={panel} locale={locale} tester={tester} c={c}/>}
   </dialog>
 }
 
 
-function Comparison({c}){
-  return <div className="comparison"><del>{c.before}</del><span aria-hidden="true">→</span><strong>{c.after}</strong></div>
-}
+
 
 function QuickActions({c,open}){
   const [visible,setVisible]=useState(false)
@@ -187,23 +220,128 @@ function QuickActions({c,open}){
   </aside>
 }
 
-function Testers({c,apply}){
+function PageIntro({id,label,title,body,image,children}){
+  return <section id={id} className="page-intro">
+    <div className="wrap">
+      <div>
+        <Label>{label}</Label>
+        <h1>{title.replace('<br>',' ')}</h1>
+        {body&&<p>{body}</p>}
+        {children}
+      </div>
+      <img className="page-art" src={'/'+image+'.svg'} width="600" height="480" alt=""/>
+    </div>
+  </section>
+}
+
+function Services({c}){
+  return <>
+    <PageIntro id="services" label={c.services} title={c.validation} body={c.lead} image="research"/>
+    <Section id="scope" wide>
+      <h2>{c.scope}</h2>
+      {c.offerings.map(([name,description],i)=>
+        <div className="service-row" key={name}>
+          <h3>{name}</h3>
+          <p>{description}</p>
+          <div><strong>{c.output}</strong><p>{c.results[i]}</p></div>
+        </div>
+      )}
+    </Section>
+    <Section id="process" wide>
+      <Title text={c.process}/>
+      <ol className="phases">{c.phases.map((description,i)=>
+        <li key={i}>
+          <h3>{c.steps.slice(...[[0,3],[3,5],[5,7]][i]).join(' · ')}</h3>
+          <p>{description}</p>
+        </li>
+      )}</ol>
+    </Section>
+  </>
+}
+
+function DemoApplication({job}){
+  const [state,setState]=useState('')
+  async function submit(){
+    setState('loading')
+    try{
+      const {simulate}=await import('./admin/preview/store')
+      setState(simulate(job?.id||null))
+    }catch{setState('error')}
+  }
+  return <>
+    <h3>{job?.title||'테스터 인재풀'}</h3>
+    <p>미리보기에서는 ‘체험 테스터’라는 가상 지원자를 등록합니다. 실제 지원서나 알림은 발송되지 않습니다.</p>
+    {state&&state!=='loading'?<p role="status">{{
+      success:'가상 지원자가 등록되었습니다.',duplicate:'이미 가상 지원자가 등록된 공고 또는 인재풀입니다.',
+      closed:'이미 마감된 공고입니다.',error:'브라우저 저장 공간을 확인하세요.'
+    }[state]}</p>:<button className="btn primary" disabled={state==='loading'} onClick={submit}>가상 지원서 등록</button>}
+    <div className="actions"><a href="/admin/preview#applications">관리자에서 지원자 확인 →</a></div>
+  </>
+}
+
+function Testers({c,apply,locale,preview}){
+  const t=intake[locale]
+  const session=useSession()
+  const [jobs,setJobs]=useState(null)
+  const [failure,setFailure]=useState('')
+  useEffect(()=>{
+    if(preview){
+      let active=true,unsubscribe,timer
+      import('./admin/preview/store').then(({subscribe,publicJobs,read})=>{
+        if(!active)return
+        function sync(data){
+          clearTimeout(timer)
+          const list=publicJobs(data)
+          setJobs(list)
+          if(list.length)timer=setTimeout(()=>sync(read()),Math.min(2147483647,Math.max(1,Date.parse(list[0].deadline)-Date.now()+1)))
+        }
+        unsubscribe=subscribe(sync)
+      }).catch(()=>setFailure('error'))
+      return ()=>{active=false;unsubscribe?.();clearTimeout(timer)}
+    }
+    request().then(data=>{
+      if(!data.enabled){setFailure("setup");return}
+      setJobs(data.jobs)
+      const id=sessionStorage.getItem('gv.apply')
+      if(session&&id){
+        sessionStorage.removeItem('gv.apply')
+        const job=data.jobs.find(entry=>entry.id===id)
+        if(job||id==='tester')apply(job||'tester')
+        else setFailure('closed')
+      }
+    }).catch(err=>setFailure(err.message==='setup'?'setup':'error'))
+  },[session?.user.id,preview])
+  function choose(job){
+    if(!preview&&!session)sessionStorage.setItem('gv.apply',job?.id||'tester')
+    apply(job||'tester')
+  }
   return <main className="testers">
-    <section className="sage"><div className="wrap">
-      <Label>{c.tester}</Label>
-      <h1>{c.headline}</h1>
-      <p>{c.testIntro}</p>
-      <div className="actions"><Action onClick={apply}>{c.apply}</Action></div>
+    <PageIntro id="tester-intro" label={c.tester} title={c.headline} body={c.testIntro} image="session">
+      <div className="actions"><Action onClick={()=>choose()}>{t.pool}</Action></div>
+    </PageIntro>
+    <section id="open-studies" className="open-studies"><div className="wrap">
+      {preview&&<div className="study-demo"><strong>가상 공고 미리보기</strong><span>이 브라우저의 관리자 예시 데이터와 연동됩니다.</span><a href="/admin/preview#recruitments">공고 관리 →</a></div>}
+      <h2>{t.jobs}</h2>
+      {session&&<Access session={session} t={t}/>}
+      {failure?<p>{t[failure]}</p>:!jobs?<p>…</p>:!jobs.length?<p>{t.empty}</p>:null}
+      {jobs?.map(job=><article key={job.id}>
+        <div className="job-body"><small>{job.category}</small>
+        <h3>{job.title}</h3>
+        <p>{job.description}</p>
+        <dl>{[job.requirements,job.schedule,job.reward,job.recording].map((v,i)=><div key={i}><dt>{t.jobFields[i]}</dt><dd>{v}</dd></div>)}</dl></div>
+        <div className="job-action"><span>{t.deadline}</span><time dateTime={job.deadline}>{new Date(job.deadline).toLocaleString(locale,{dateStyle:'medium',timeStyle:'short'})}</time>
+        <Action onClick={()=>choose(job)}>{t.apply}</Action></div>
+      </article>)}
     </div></section>
     <section><div className="wrap">
       {c.guide.map(([q,a])=><div className="guide" key={q}><h2>{q}</h2><p>{a}</p></div>)}
-      <div className="actions"><Action onClick={apply}>{c.apply}</Action></div>
+      <div className="actions"><Action onClick={()=>choose()}>{t.pool}</Action></div>
     </div></section>
   </main>
 }
 
-export default function Site({testers=false}){
-  const [locale,setLocale]=useState('en')
+export default function Site({page='home',preview=false}){
+  const [locale,setLocale]=useState(preview?'ko':'en')
   const [night,setNight]=useState(false)
   const [menu,setMenu]=useState(false)
   const [panel,setPanel]=useState(null)
@@ -245,10 +383,9 @@ export default function Site({testers=false}){
   }
   const project=<Action onClick={()=>setPanel('project')}>{c.project}</Action>
   const picker=<Picker locale={locale} select={select}/>
-  const links=<>
-    <a href="/#services">{c.services}</a><button className="nav-report" onClick={()=>{if(menu)menuButton.current.focus();setPanel('report')}}>{c.sample}</button><a href="/#about">{c.about}</a>
-    <a href="/testers" aria-current={testers?"page":undefined}>{c.tester}</a>
-  </>
+  const links=[['services',c.services],['sample-report',c.sample],['about',c.about],['testers',c.tester]].map(([slug,title])=>
+    <Link key={slug} href={'/'+slug} aria-current={page===slug?'page':undefined}>{title}</Link>
+  )
   const [first,last]=c.hero.replace(/<\/?em>/g,'').split('<br>')
   return <>
     <header id="top" onKeyDown={e=>{if(menu&&e.key==='Escape'){setMenu(false);menuButton.current.focus()}}} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))setMenu(false)}}>
@@ -269,29 +406,49 @@ export default function Site({testers=false}){
         <nav id="navigation" className={menu?'open':''} onClick={()=>setMenu(false)}>{links}</nav>
       </div>
     </header>
-    {testers?<Testers c={c} apply={()=>setPanel('tester')}/>:<main>
+    {page==='home'&&<main>
       <div className="wrap hero"><div>
         <Label>{c.focus}</Label>
         <h1>{first}<br/><em>{last}</em></h1><p>{c.intro}</p>
-        <div className="actions">{project}<Action secondary onClick={()=>setPanel('report')}>{c.view}</Action></div>
+        <div className="actions">{project}<Link className="btn" href="/sample-report">{c.view}</Link></div>
       </div>
       <Carousel locale={locale}/></div>
-      <Section id="teams" tone="sage" wide><h2>{c.teams}</h2>
-        <div className="list">{c.audiences.map((s,i)=><div key={i}><svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2"><path d={icons[i]} strokeLinecap="round" strokeLinejoin="round"/>{i===1&&<g fill="currentColor" stroke="none"><circle cx="25" cy="20" r="1.6"/><circle cx="30" cy="16" r="1.6"/></g>}</svg><h3>{s}</h3></div>)}</div>
-      </Section>
-      <Section id="services"><div><Title text={c.validation}/></div><Rows items={c.offerings}/></Section>
-      <Section id="sample" tone="dark"><div><Title text={c.evidence}/><p>{c.deliverables}</p><div className="actions"><Action onClick={()=>setPanel('report')}>{c.view}</Action></div></div>
-        <div className="sheet"><small>{c.sampleNote}</small><h3>{c.study}</h3><Comparison c={c}/></div>
-      </Section>
-      <Section id="process" wide><Title text={c.process}/><div className="steps">{c.steps.map((s,i)=><span key={i}><small>0{i+1}</small>{s}</span>)}</div></Section>
-      <Section id="growth" tone="sage"><div><Title text={c.growth}/></div><p>{c.markets}</p></Section>
-      <Section id="about"><div><Title text={c.mission}/></div><p>{c.studio}</p></Section>
-      <Section id="faq"><div><Title text={c.questions}/></div><Rows items={c.faq}/></Section>
-      <Section id="contact" tone="dark"><div><Title text={c.contact}/><p>{c.prompt}</p></div><div>{project}</div></Section>
+
+      <section className="sage"><div className="wrap overview">
+        <Link href="/services"><strong>{c.services} ↗</strong><span>{c.offerings.slice(0,3).map(([name])=>name).join(' · ')}</span></Link>
+        <Link href="/about"><strong>{c.about} ↗</strong><span>{c.mission.replace('<br>',' ')}</span></Link>
+      </div></section>
     </main>}
-    <footer><div className="wrap"><span>© {new Date().getFullYear()} GAMIVERN</span><a href={'mailto:'+email}>{email}</a></div></footer>
+    {page==='services'&&<main>
+      <Services c={c}/>
+
+      <Section id="sample" tone="sage"><Title text={c.evidence}/><div><p>{c.deliverables}</p><div className="actions"><Link className="btn" href="/sample-report">{c.view}</Link></div></div></Section>
+      <Section id="faq"><div><Title text={c.questions}/></div><Rows items={c.faq}/></Section>
+
+      <Section id="contact" tone="dark"><div><Title text={c.contact}/><p>{c.prompt}</p></div><div>{project}</div></Section>
+
+    </main>}
+    {page==='sample-report'&&<main>
+      <Reports c={c} locale={locale} Intro={PageIntro}/>
+      <Section id="contact" tone="dark"><div><Title text={c.contact}/><p>{c.prompt}</p></div><div>{project}</div></Section>
+
+    </main>}
+    {page==='about'&&<main>
+      <PageIntro id="about" label={c.about} title={c.mission} body={c.studio} image="world"/>
+      <Section id="principle"><h2>{c.why}</h2><p>{c.principle}</p></Section>
+      <Section id="teams" tone="sage" wide><Label>{c.exampleLabel}</Label><h2>{c.teams}</h2>
+        <div className="list">{c.audiences.map((s,i)=><div key={i}><svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2"><path d={icons[i]} strokeLinecap="round" strokeLinejoin="round"/>{i===1&&<g fill="currentColor" stroke="none"><circle cx="25" cy="20" r="1.6"/><circle cx="30" cy="16" r="1.6"/></g>}</svg><h3>{s}</h3><p>{c.examples[i]}</p></div>)}</div>
+      </Section>
+
+      <Section id="growth" ><div><Title text={c.growth}/></div><div><p>{c.markets}</p><div className="actions"><Link className="btn" href="/services">{c.services} →</Link></div></div></Section>
+
+      <Section id="contact" tone="dark"><div><Title text={c.contact}/><p>{c.prompt}</p></div><div>{project}</div></Section>
+
+    </main>}
+    {page==='testers'&&<Testers preview={preview} c={c} locale={locale} apply={setPanel}/>}
+    <footer><div className="wrap"><Link href="/privacy">{intake[locale].privacy}</Link><span>© {new Date().getFullYear()} GAMIVERN</span><a href={'mailto:'+email}>{email}</a></div></footer>
     {!menu&&<QuickActions c={c} open={()=>setPanel('project')}/>}
-    <Panel locale={locale} c={c} panel={panel} setPanel={setPanel}/>
+    <Panel preview={preview} locale={locale} c={c} panel={panel} setPanel={setPanel}/>
   </>
 }
 const slides=['computer','session','findings']
@@ -327,6 +484,8 @@ function Carousel({locale}){
     </div>
   </div>
 }
+
+
 
 
 

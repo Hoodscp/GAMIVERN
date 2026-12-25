@@ -29,8 +29,10 @@ assert.deepEqual(issues,[],width+' '+key+' '+issues)
 }
 if(width===320||width===1366){
 await p.click('.hero .btn:not(.primary)')
-await p.click('dialog .btn')
-assert.equal(await p.locator('dialog input:not([type=hidden])').count(),8)
+await p.waitForSelector('.study')
+assert.equal(await p.locator('.study section').count(),5)
+await p.click('#contact .btn')
+assert.equal(await p.locator('dialog input:not([type=hidden]):not(.trap)').count(),8)
 await p.fill('#mail-user','hello')
 await p.selectOption('.address select','naver.com')
 assert.equal(await p.inputValue('.address input[type=hidden]'),'hello@naver.com')
@@ -52,12 +54,24 @@ await p.waitForSelector('.testers')
 await p.waitForSelector('html[lang=de]')
 await p.click('.testers .actions button')
 await p.waitForSelector('dialog[open]')
-assert.equal(await p.locator('dialog input:not([type=hidden])').count(),9)
+await p.waitForSelector('dialog p')
 await p.click('#close')
 await p.click('.theme')
 await p.reload({waitUntil:'networkidle'})
 await p.waitForSelector('html[lang=de]')
-await p.click('.brand')
+async function tab(slug){
+ if(width<1051)await p.click('.menu')
+ await p.click('nav a[href="/'+slug+'"]')
+ await p.waitForSelector('nav a[aria-current=page][href="/'+slug+'"]',{state:'attached'})
+ await p.waitForSelector('html[lang=de]')
+ assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+}
+await tab('about')
+await tab('services')
+await p.goBack()
+await p.waitForSelector('#about')
+await p.goForward()
+await p.waitForSelector('#services')
 await p.waitForSelector('html[lang=de]')
 await p.click('#faq summary')
 await p.waitForSelector('#faq details[open]')
@@ -68,7 +82,9 @@ await p.click('.quick button:first-child')
 await p.waitForFunction(()=>scrollY===0)
 await p.click('header .lang')
 await p.click('header .choices [lang=en]')
-assert.equal(await p.locator('footer a').count(),1)
+assert.equal(await p.locator('footer a').count(),2)
+await p.click('.brand')
+await p.waitForSelector('.hero')
 }
 }
 await p.setViewportSize({width:1366,height:850})
@@ -82,9 +98,16 @@ for(let i=1;i<=2;i++){
 }
 await p.click('.controls button:last-child')
 assert.equal(await p.locator('.controls button:last-child').getAttribute('aria-label'),'Play')
-console.log('49 layouts checked')
+const admin=await p.request.get(new URL('/api/desk?view=admin',p.url()).href)
+assert.equal(admin.status(),403)
+await p.goto(new URL('/admin',p.url()).href)
+await p.waitForSelector('.desk.login')
+assert.equal(await p.locator('.records').count(),0)
+console.log('49 layouts and unauthenticated admin checks passed')
 }finally{await browser.close()}
 })()
+
+
 
 
 
